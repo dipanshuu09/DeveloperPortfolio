@@ -1,0 +1,25 @@
+==================================
+       SYSTEM INFORMATION
+==================================
+Name: Dipanshu Kumar
+Roll Number: 2601060149
+Date: Wed Dec  2 16:38:17 UTC 2026
+
+CPU Information:
+Model name:                              11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz
+Logical Processors: 8
+
+Memory Information:
+               total        used        free      shared  buff/cache   available
+Mem:           3.5Gi       409Mi       3.0Gi       4.1Mi       224Mi       3.1Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+Top 3 Running Processes:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.4  24112 15488 ?        Ss   16:22   0:00 /sbin/init
+root         208  0.0  0.8 123464 32864 ?        Ssl  16:22   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         146  0.0  0.8  44096 29876 ?        Ss   16:22   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+
+==================================
+       END OF REPORT
+==================================
